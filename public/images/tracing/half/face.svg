@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Center Line -->
+  <line x1="200" y1="40" x2="200" y2="360" stroke="#cfd8dc" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Left Side: Solid Kid Face -->
+  <path d="M 200 70 C 120 70 70 120 70 200 C 70 280 120 330 200 330 Z" fill="#ffe0b2" stroke="#ffb74d" stroke-width="3"/>
+  <!-- Hair Left -->
+  <path d="M 200 70 C 140 60 80 100 80 140 C 100 130 120 120 150 110 C 170 100 185 90 200 85 Z" fill="#5d4037"/>
+  <!-- Eye Left -->
+  <circle cx="150" cy="180" r="12" fill="#3e2723"/>
+  <circle cx="153" cy="177" r="4" fill="#ffffff"/>
+  <!-- Eyebrow Left -->
+  <path d="M 135 155 Q 150 145 165 155" fill="none" stroke="#5d4037" stroke-width="4" stroke-linecap="round"/>
+  <!-- Cheek Left -->
+  <ellipse cx="120" cy="220" rx="14" ry="9" fill="#ff8a80" opacity="0.6"/>
+  <!-- Ear Left -->
+  <path d="M 70 180 C 50 180 45 210 70 220" fill="#ffe0b2" stroke="#ffb74d" stroke-width="3"/>
+  <!-- Smile Left -->
+  <path d="M 160 255 Q 185 275 200 275" fill="none" stroke="#d84315" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Right Side: Dotted Missing Half to Trace -->
+  <path d="M 200 70 C 280 70 330 120 330 200 C 330 280 280 330 200 330" fill="#fff3e0" fill-opacity="0.3" stroke="#ff9800" stroke-width="5" stroke-dasharray="8 6" stroke-linecap="round"/>
+  <!-- Ear Right Dotted -->
+  <path d="M 330 180 C 350 180 355 210 330 220" fill="none" stroke="#ff9800" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <!-- Eye Right Dotted -->
+  <circle cx="250" cy="180" r="12" fill="none" stroke="#5d4037" stroke-width="4" stroke-dasharray="4 4"/>
+  <!-- Smile Right Dotted -->
+  <path d="M 200 275 Q 215 275 240 255" fill="none" stroke="#e64a19" stroke-width="5" stroke-dasharray="6 4" stroke-linecap="round"/>
+</svg>

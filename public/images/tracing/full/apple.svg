@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="appleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5252"/>
+      <stop offset="100%" stop-color="#d50000"/>
+    </linearGradient>
+    <filter id="appleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#b71c1c" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Apple Body Outline -->
+  <path d="M 200 110 C 160 70 90 90 90 170 C 90 250 150 330 200 310 C 250 330 310 250 310 170 C 310 90 240 70 200 110 Z" fill="url(#appleGrad)" stroke="#b71c1c" stroke-width="5" stroke-dasharray="9 6" filter="url(#appleShadow)"/>
+  <!-- Stem -->
+  <path d="M 200 110 C 200 70 215 50 230 45" fill="none" stroke="#5d4037" stroke-width="6" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <path d="M 205 85 C 230 75 255 80 265 95 C 255 110 230 105 205 85 Z" fill="#76ff03" stroke="#33691e" stroke-width="3"/>
+  <!-- Cute Face -->
+  <circle cx="165" cy="190" r="10" fill="#ffffff"/>
+  <circle cx="235" cy="190" r="10" fill="#ffffff"/>
+  <circle cx="167" cy="190" r="6" fill="#212121"/>
+  <circle cx="237" cy="190" r="6" fill="#212121"/>
+  <ellipse cx="145" cy="210" rx="10" ry="7" fill="#ff8a80" opacity="0.6"/>
+  <ellipse cx="255" cy="210" rx="10" ry="7" fill="#ff8a80" opacity="0.6"/>
+  <path d="M 185 220 Q 200 240 215 220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="triGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce4ec"/>
+      <stop offset="100%" stop-color="#f8bbd0"/>
+    </linearGradient>
+    <filter id="triShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#c2185b" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <polygon points="200,70 330,320 70,320" fill="url(#triGrad)" stroke="#e91e63" stroke-width="4" stroke-dasharray="8 6" stroke-linejoin="round" filter="url(#triShadow)"/>
+  <!-- Cute Face -->
+  <circle cx="175" cy="220" r="10" fill="#37474f"/>
+  <circle cx="225" cy="220" r="10" fill="#37474f"/>
+  <circle cx="178" cy="217" r="3" fill="#ffffff"/>
+  <circle cx="228" cy="217" r="3" fill="#ffffff"/>
+  <ellipse cx="155" cy="235" rx="10" ry="7" fill="#ff4081" opacity="0.4"/>
+  <ellipse cx="245" cy="235" rx="10" ry="7" fill="#ff4081" opacity="0.4"/>
+  <path d="M 190 245 Q 200 260 210 245" fill="none" stroke="#880e4f" stroke-width="4" stroke-linecap="round"/>
+</svg>

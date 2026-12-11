@@ -1,0 +1,159 @@
+:root {
+  /* Child-friendly vibrant palette */
+  --primary-color: #ff5722;
+  --primary-light: #ff8a65;
+  --primary-soft: #fbe9e7;
+
+  --secondary-color: #4caf50;
+  --secondary-light: #81c784;
+  --secondary-soft: #e8f5e9;
+
+  --accent-yellow: #ffc107;
+  --accent-yellow-light: #ffe082;
+  --accent-yellow-soft: #fffde7;
+
+  --accent-blue: #2196f3;
+  --accent-blue-light: #64b5f6;
+  --accent-blue-soft: #e3f2fd;
+
+  --accent-purple: #9c27b0;
+  --accent-purple-light: #ba68c8;
+  --accent-purple-soft: #f3e5f5;
+
+  --accent-pink: #e91e63;
+  --accent-pink-light: #f06292;
+  --accent-pink-soft: #fce4ec;
+
+  --bg-main: #fbfdff;
+  --bg-card: #ffffff;
+  --text-dark: #263238;
+  --text-muted: #607d8b;
+  --border-light: #eceff1;
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.12);
+  --shadow-hover: 0 20px 48px rgba(0, 0, 0, 0.16);
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 9999px;
+
+  --font-family-body: var(--font-nunito), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-heading: var(--font-fredoka), "Comic Sans MS", -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100%;
+  font-family: var(--font-family-body);
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+button {
+  font-family: var(--font-family-heading);
+  border: none;
+  background: none;
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+textarea,
+select {
+  font-family: var(--font-family-body);
+}
+
+/* Kid-friendly playful custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Keyframe animations */
+@keyframes bounceSmall {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+/* Hide Next.js dev indicator pills and overlays */
+nextjs-portal,
+#__next-build-watcher,
+[data-nextjs-dialog-overlay],
+[data-nextjs-toast],
+[data-nextjs-dev-indicator] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rectGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="100%" stop-color="#c8e6c9"/>
+    </linearGradient>
+    <filter id="rectShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#2e7d32" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect x="60" y="120" width="280" height="160" rx="16" fill="url(#rectGrad)" stroke="#388e3c" stroke-width="4" stroke-dasharray="8 6" filter="url(#rectShadow)"/>
+  <!-- Cute Face -->
+  <circle cx="160" cy="180" r="11" fill="#37474f"/>
+  <circle cx="240" cy="180" r="11" fill="#37474f"/>
+  <circle cx="163" cy="177" r="3.5" fill="#ffffff"/>
+  <circle cx="243" cy="177" r="3.5" fill="#ffffff"/>
+  <ellipse cx="135" cy="195" rx="12" ry="8" fill="#ff7043" opacity="0.4"/>
+  <ellipse cx="265" cy="195" rx="12" ry="8" fill="#ff7043" opacity="0.4"/>
+  <path d="M 185 205 Q 200 225 215 205" fill="none" stroke="#1b5e20" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

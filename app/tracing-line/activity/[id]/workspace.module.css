@@ -1,0 +1,97 @@
+.page {
+  min-height: 100vh;
+  padding: 24px 20px 60px;
+  background: linear-gradient(135deg, #fff7ed 0%, #fffbeb 50%, #f0fdf4 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.decorCircle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(50px);
+  opacity: 0.4;
+}
+
+.decorOne {
+  width: 320px;
+  height: 320px;
+  background: #fed7aa;
+  top: -60px;
+  left: -80px;
+}
+
+.decorTwo {
+  width: 360px;
+  height: 360px;
+  background: #bbf7d0;
+  bottom: -60px;
+  right: -80px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.notFoundCard {
+  background: #ffffff;
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  border: 3px solid #fed7aa;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.notFoundIcon {
+  font-size: 56px;
+}
+
+.notFoundTitle {
+  font-size: 26px;
+  color: #1e293b;
+  margin: 0;
+}
+
+.notFoundDesc {
+  font-size: 16px;
+  color: #64748b;
+  margin: 0;
+}
+
+.backBtn {
+  margin-top: 10px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #ff5722 0%, #f97316 100%);
+  color: #ffffff;
+  border-radius: 9999px;
+  font-size: 17px;
+  font-weight: 850;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  border: 2px solid #ea580c;
+  box-shadow: 0 4px 0 #c2410c, 0 6px 16px rgba(249, 115, 22, 0.3);
+  transition: all 0.15s cubic-bezier(0.34, 1.56, 0.64, 1);
+  user-select: none;
+}
+
+.backBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #c2410c, 0 8px 20px rgba(249, 115, 22, 0.4);
+}
+
+.backBtn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #c2410c;
+}

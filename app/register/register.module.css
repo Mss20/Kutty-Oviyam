@@ -1,0 +1,239 @@
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(10px, 2.5vh, 24px) 16px;
+  box-sizing: border-box;
+  background: 
+    linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)),
+    url("/images/fairytale-bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+  overflow-y: auto;
+}
+
+.card {
+  width: 100%;
+  max-width: 540px;
+  margin: auto 0;
+  padding: clamp(18px, 2.8vh, 28px) clamp(20px, 3.5vw, 34px);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22), 0 0 0 2px rgba(255, 255, 255, 0.8);
+  border: 3px solid #fed7aa;
+  position: relative;
+  z-index: 10;
+  box-sizing: border-box;
+}
+
+.logo {
+  text-align: center;
+  font-size: clamp(32px, 4.5vh, 42px);
+  margin-bottom: 2px;
+  line-height: 1;
+}
+
+.card h1 {
+  text-align: center;
+  margin: 0;
+  color: #263238;
+  font-size: clamp(22px, 3vh, 26px);
+  font-family: var(--font-family-heading);
+}
+
+.subtitle {
+  text-align: center;
+  color: #607d8b;
+  margin: 3px 0 clamp(10px, 1.8vh, 18px);
+  font-size: clamp(13px, 1.6vh, 14.5px);
+  font-weight: 500;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: clamp(8px, 1.4vh, 12px);
+}
+
+.inputGroup label {
+  margin-bottom: 4px;
+  color: #37474f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.inputGroup input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: clamp(8px, 1.2vh, 11px) 13px;
+  border: 1.5px solid #cfd8dc;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #263238;
+  font-size: 14.5px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.inputGroup input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.15);
+}
+
+.error {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #ffebee;
+  color: #c62828;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.success {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.button {
+  width: 100%;
+  padding: clamp(10px, 1.4vh, 13px);
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4caf50 0%, #43a047 100%);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 4px;
+  box-shadow: 0 4px 14px rgba(76, 175, 80, 0.28);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease,
+    background 0.2s;
+}
+
+.button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #43a047 0%, #388e3c 100%);
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.35);
+  transform: translateY(-1px);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.loginText {
+  margin-top: clamp(8px, 1.4vh, 14px);
+  text-align: center;
+  color: #607d8b;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.link {
+  margin-left: 6px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #4caf50;
+  font-size: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.link:hover {
+  color: #2e7d32;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .card h1 {
+    font-size: 22px;
+  }
+}
+
+/* Height-based media query for screens with limited vertical space (e.g., 768px laptop with 125%-150% scaling) */
+@media (max-height: 680px) {
+  .page {
+    padding: 8px 12px;
+  }
+
+  .card {
+    padding: 14px 22px;
+  }
+
+  .logo {
+    font-size: 28px;
+    margin-bottom: 0px;
+  }
+
+  .card h1 {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    margin: 2px 0 8px;
+    font-size: 12.5px;
+  }
+
+  .inputGroup {
+    margin-bottom: 6px;
+  }
+
+  .inputGroup label {
+    margin-bottom: 2px;
+    font-size: 12px;
+  }
+
+  .inputGroup input {
+    padding: 6px 10px;
+    font-size: 13.5px;
+  }
+
+  .button {
+    padding: 9px 12px;
+    font-size: 14.5px;
+    margin-top: 2px;
+  }
+
+  .loginText {
+    margin-top: 8px;
+    font-size: 12.5px;
+  }
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="eleBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b0bec5"/>
+      <stop offset="50%" stop-color="#90a4ae"/>
+      <stop offset="100%" stop-color="#78909c"/>
+    </linearGradient>
+    <linearGradient id="eleBackLegGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78909c"/>
+      <stop offset="100%" stop-color="#607d8b"/>
+    </linearGradient>
+    <linearGradient id="eleEarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cfd8dc"/>
+      <stop offset="100%" stop-color="#b0bec5"/>
+    </linearGradient>
+    <filter id="eleGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#455a64" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Far Legs (Giving realistic 4-legged depth) -->
+  <!-- Far Rear Leg -->
+  <path d="M 285 235 C 285 255 282 270 280 282 L 252 282 C 254 265 258 248 262 238 Z" fill="url(#eleBackLegGrad)" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Far Rear Toenails -->
+  <ellipse cx="260" cy="281" rx="4" ry="2.5" fill="#eceff1"/>
+  <ellipse cx="270" cy="281" rx="4" ry="2.5" fill="#eceff1"/>
+
+  <!-- Far Front Leg -->
+  <path d="M 188 205 C 185 230 182 255 180 282 L 152 282 C 154 250 158 215 162 185 Z" fill="url(#eleBackLegGrad)" stroke="#455a64" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Far Front Toenails -->
+  <ellipse cx="160" cy="281" rx="4" ry="2.5" fill="#eceff1"/>
+  <ellipse cx="170" cy="281" rx="4" ry="2.5" fill="#eceff1"/>
+
+  <!-- Tail Tuft behind body -->
+  <path d="M 363 218 C 368 224 366 234 362 238 C 358 234 357 225 360 219 Z" fill="#37474f"/>
+
+  <!-- Main Elephant Body Outline (Trunk, Head, Back, Tail, Near Legs, Underbelly, Chin) -->
+  <path d="M 50 185 C 45 190 48 200 58 202 C 75 205 95 195 105 160 C 110 145 105 125 110 110 C 118 85 155 75 185 80 C 215 75 260 75 295 90 C 330 105 355 140 355 180 C 358 185 368 205 365 225 C 362 230 356 230 354 222 C 353 205 348 190 345 185 C 345 205 342 245 340 290 L 300 290 C 300 270 302 250 300 235 C 285 240 255 240 240 235 C 240 250 238 270 238 290 L 198 290 C 198 260 196 230 192 205 C 188 185 175 175 155 175 C 140 178 120 185 105 205 C 90 225 65 220 52 205 C 46 198 46 188 50 185 Z" fill="url(#eleBodyGrad)" stroke="#37474f" stroke-width="5" stroke-dasharray="9 6" stroke-linejoin="round" filter="url(#eleGlow)"/>
+
+  <!-- Near Front Toenails -->
+  <ellipse cx="206" cy="289" rx="5" ry="3" fill="#ffffff"/>
+  <ellipse cx="218" cy="289" rx="5" ry="3" fill="#ffffff"/>
+  <ellipse cx="230" cy="289" rx="5" ry="3" fill="#ffffff"/>
+
+  <!-- Near Rear Toenails -->
+  <ellipse cx="308" cy="289" rx="5" ry="3" fill="#ffffff"/>
+  <ellipse cx="320" cy="289" rx="5" ry="3" fill="#ffffff"/>
+  <ellipse cx="332" cy="289" rx="5" ry="3" fill="#ffffff"/>
+
+  <!-- Trunk Wrinkle Lines -->
+  <path d="M 88 165 Q 96 170 102 163" stroke="#546e7a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M 78 180 Q 86 185 92 178" stroke="#546e7a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M 68 195 Q 76 198 82 192" stroke="#546e7a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Large Cute Ear Outer Outline -->
+  <path d="M 175 80 C 205 75 235 95 240 130 C 245 165 220 195 185 195 C 155 195 150 160 158 135 C 162 110 168 90 175 80 Z" fill="url(#eleEarGrad)" stroke="#37474f" stroke-width="4.5" stroke-dasharray="8 5"/>
+
+  <!-- Pink Inner Ear -->
+  <path d="M 180 98 C 200 95 222 110 225 135 C 228 160 210 180 185 180 C 165 180 162 155 168 135 Z" fill="#ffcdd2" opacity="0.75"/>
+
+  <!-- Friendly Smiling Mouth Curve -->
+  <path d="M 145 168 Q 155 178 165 168" fill="none" stroke="#263238" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Cute Rosy Cheek -->
+  <ellipse cx="145" cy="150" rx="10" ry="7" fill="#ff8a80" opacity="0.55"/>
+
+  <!-- Friendly Big Eye -->
+  <circle cx="130" cy="120" r="11" fill="#ffffff"/>
+  <circle cx="129" cy="120" r="8" fill="#212121"/>
+  <circle cx="126" cy="117" r="3" fill="#ffffff"/>
+  <circle cx="131" cy="122" r="1.5" fill="#ffffff"/>
+
+  <!-- Cute Little Eyebrow -->
+  <path d="M 120 108 Q 128 103 136 107" fill="none" stroke="#37474f" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
