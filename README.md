@@ -1,6 +1,8 @@
+# Kutty-Oviyam
+A web-based platform that helps children improve their drawing and coloring skills through fun interactive activities.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Getting Startedss
 
 First, run the development server:
 
